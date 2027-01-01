@@ -1,0 +1,17 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Noxva",
+  "orientation": "portrait",
+  "scope": "/Webnganggur/",
+  "short_name": "Noxva",
+  "start_url": "/Webnganggur/",
+  "theme_color": "#ffffff",
+  "id": "/Webnganggur/",
+  "description": "A special New Year 2027 celebration by NOXVA.",
+  "lang": "id",
+  "categories": [
+    "entertainment"
+  ]
+}
