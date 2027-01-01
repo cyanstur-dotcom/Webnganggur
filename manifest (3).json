@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Noxva",
+  "orientation": "any",
+  "scope": "/Webnganggur/",
+  "short_name": "Noxva",
+  "start_url": "/Webnganggur/",
+  "theme_color": "#ffffff",
+  "id": "/Webnganggur/",
+  "description": "New years",
+  "lang": "id"
+}
