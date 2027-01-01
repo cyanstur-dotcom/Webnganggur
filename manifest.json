@@ -10,5 +10,12 @@
   "theme_color": "#ffffff",
   "id": "/Webnganggur/",
   "description": "New years",
-  "lang": "id"
+  "lang": "id",
+  "icons": [
+  {
+    "src": "noxva.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+]
 }
